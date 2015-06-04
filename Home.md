@@ -65,6 +65,6 @@ I made THIS_PLUGIN to fill that niche. It's the sound-generation and instrument 
 - If pitch slide and auto-arpeggio are both enabled and you press multiple keys, only the arpeggio will be heard. However the pitch slide will still occur when playing single notes.
 
 ### Other effects:
-- The Vxx (Timbre) effect can be emulated with the "Duty/Tone" knob. The values are the same. Values higher than those allowed in FT for a given channel type will just wrap around.
+- The Vxx (Timbre) effect can be emulated with the "Duty/Tone" knob.
 - The DPCM Wxx/Xxx/Yxx/Zxx effects can be emulated with the "Pitch", "Retrig", "Offset", and "Delta" knobs on the DPCM page.
 - The FDS Hxx/Ixx/Jxx (Modulation control) effects can be emulated with the "Mod Depth" and "Mod Speed" knobs on the FDS page.
